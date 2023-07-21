@@ -7,3 +7,6 @@ It does not have an impact on functionality, it is rather an internal issue.
 
 ### Create NuGet package
 Create a NuGet package, so the Dukascopy data processing can be plugged into other/3rd party .net projects.
+
+### Release Build
+The automatic or semiautomatic release build should be introduced to make non-dotnet people's life easier.

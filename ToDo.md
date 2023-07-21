@@ -5,6 +5,9 @@ The resampling process loads all data into the memory. This is not effective. A 
 Due to the nature of the data, there are memory issues reported by Raider. These issues are muted currently, but it will be addressed in the future.
 It does not have an impact on functionality, it is rather an internal issue.
 
+### Create more detailed documentation
+Dukas.NET has many command lines switches which need to be described in more details. Create GitHub pages with proper documentation.
+
 ### Create NuGet package
 Create a NuGet package, so the Dukascopy data processing can be plugged into other/3rd party .net projects.
 

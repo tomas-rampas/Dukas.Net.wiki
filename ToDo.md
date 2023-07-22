@@ -14,7 +14,7 @@ Dukas.NET has many command lines switches which have to be described in more det
 The automatic or semiautomatic release build should be introduced to make non-dotnet people's life easier.
 
 ***
-## Done
+# Done
 ### Create NuGet package
 Create a NuGet package, so the Dukascopy data processing can be plugged into other/3rd party .net projects.
 
